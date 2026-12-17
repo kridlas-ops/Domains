@@ -28,6 +28,7 @@ roblox.studio
 robloxads.com
 robloxapp.com
 robloxcorporation.com
+robloxdev.com
 robloxgame.com
 robloxmail.com
 robloxmedia.com
